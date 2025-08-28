@@ -17,8 +17,11 @@ class GradientContainer extends StatelessWidget {
         gradient: LinearGradient(
             colors: [color1, color2], begin: arahAtas, end: arahBawah),
       ),
-      child: const Center(
-        child: TextStyled('Flutter'),
+      child: Center(
+        child: Image.asset(
+          'assets/images/dice-5.png',
+          width: 300,
+        ),
       ),
     );
   }
